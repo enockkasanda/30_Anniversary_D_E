@@ -53,7 +53,6 @@
             <div class="nav-links" id="nav-links">
                 <a href="#celebration">The Celebration</a>
                 <a href="#attire">Dress Code</a>
-                <a href="#rsvp" class="nav-rsvp">RSVP ↗</a>
             </div>
         </nav>
     </header>
@@ -88,9 +87,6 @@
                     </div>
                 </div>
 
-                <a href="#rsvp" class="button button-dark">
-                    Confirm your presence 
-                </a>
 
                 <a href="#celebration" class="discover-link">
                     ↓ &nbsp; DISCOVER THE CELEBRATION
@@ -242,94 +238,7 @@
         </section>
 
 
-        <!-- RSVP -->
-        <section class="rsvp-section section-padding" id="rsvp">
-
-            <div class="section-heading">
-                <p class="eyebrow">A MOMENT TO SHARE</p>
-
-                <h2>
-                    Will you join <span>us?</span>
-                </h2>
-
-                <p>
-                    Your presence would make our celebration
-                    even more meaningful.
-                </p>
-            </div>
-
-            <form class="rsvp-form" id="rsvp-form">
-
-                <h3>Confirm your presence</h3>
-
-                <p class="form-intro">
-                    Kindly RSVP by 15 November 2026.
-                    
-                </p>
-
-                <label for="guest-name">Full name</label>
-                <input
-                    type="text"
-                    id="guest-name"
-                    name="guest_name"
-                    placeholder="Enter your full name"
-                    minlength="2"
-                    maxlength="100"
-                    autocomplete="name"
-                    required>
-
-                <fieldset class="attendance-options">
-                    <legend>Your response</legend>
-
-                    <label class="radio-option">
-                        <input
-                            type="radio"
-                            name="attendance"
-                            value="attending"
-                            required>
-                        <span>Yes, I will attend!</span>
-                    </label>
-
-                    <label class="radio-option">
-                        <input
-                            type="radio"
-                            name="attendance"
-                            value="not_attending">
-                        <span>Regrettably, I cannot attend.</span>
-                    </label>
-                </fieldset>
-
-                <label for="guest-count">Number attending</label>
-                <select id="guest-count" name="guest_count" required>
-                    <option value="1">1 person</option>
-                    <option value="2">2 people (a couple)</option>
-                </select>
-
-                <label for="guest-message">
-                    A message to the couple (optional)
-                </label>
-
-                <textarea
-                    id="guest-message"
-                    name="message"
-                    rows="4"
-                    maxlength="500"
-                    placeholder="Share your wishes with the couple..."></textarea>
-
-                <button type="submit" class="button button-dark submit-button">
-                    Submit my response 
-                </button>
-
-                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-
-                <p class="privacy-note">
-                    Your response will be used for the organisation
-                    of this celebration.
-                </p>
-
-            </form>
-
-        </section>
+        
 
 
         <!-- GIFT INFORMATION -->

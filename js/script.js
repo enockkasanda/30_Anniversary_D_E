@@ -72,7 +72,7 @@ if (menuToggle && navLinks) {
    RSVP FORM - SUPABASE CONNECTION
 ========================================= */
 
-const rsvpForm = document.getElementById("rsvp-form");
+/*const rsvpForm = document.getElementById("rsvp-form");
 const formStatus = document.getElementById("form-status");
 
 const SUPABASE_URL = "https://yuayyxvkxvijoslqvyjx.supabase.co";
@@ -156,7 +156,7 @@ if (rsvpForm && formStatus) {
                 'Submit my response <span>↗</span>';
         }
     });
-}
+}*/
 /* =========================================
    SCROLL REVEAL ANIMATIONS
 ========================================= */
